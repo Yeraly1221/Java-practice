@@ -6,8 +6,8 @@ enum TypeHuman{
     BETWEEN;
     //константы всегда стоят  переди
 
-    public void getHumanType(){
-        System.out.println(name());
+    public String getHumanType(){
+        return name();
     }
 
 }
@@ -19,7 +19,7 @@ public class Enum {
      */
     public static void main(String[] args){
         TypeHuman typeHuman = TypeHuman.PASSIVE;
-        typeHuman.getHumanType();
+        System.out.println(typeHuman.getHumanType());
     }
 
 }
